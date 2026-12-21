@@ -78,6 +78,9 @@
     "**/test_data.json",
 
     // wasm
-    "**/lib/wasm/**/*.js"
+    "**/lib/wasm/**/*.js",
+
+    "**/LICENSE",
+    "**/NOTICE"
   ]
 }
