@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'leopard_flutter'
-  s.version          = '3.0.0'
+  s.version          = '3.1.0'
   s.summary          = 'A Flutter package plugin for Picovoice\'s Leopard Speech-to-Text engine'
   s.description      = <<-DESC
   A Flutter package plugin for Picovoice\'s Leopard Speech-to-Text engine
@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   s.source_files = 'Classes/**/*'
   s.platform = :ios, '16.0'
   s.dependency 'Flutter'
-  s.dependency 'Leopard-iOS', '~> 3.0.0'
+  s.dependency 'Leopard-iOS', '~> 3.1.0'
 
   s.swift_version = '5.0'
 end
