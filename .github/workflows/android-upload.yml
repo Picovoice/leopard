@@ -32,7 +32,7 @@ jobs:
 
     - name: Build binding
       run: ./gradlew assembleRelease --info
-      working-directory: binding/android/Orca
+      working-directory: binding/android/Leopard
 ############## REMOVE AFTER RELEASE ##########################
 
     - name: set up JDK 17
