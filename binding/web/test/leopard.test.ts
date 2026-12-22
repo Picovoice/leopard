@@ -292,7 +292,7 @@ describe('Leopard Binding', function () {
                 pcm,
                 testParam.transcript,
                 testParam.error_rate,
-                testParam.words.map((w: any) => ({
+                testParam.words.filter((w: any) => w.punct === false ).map((w: any) => ({
                   word: w.word,
                   startSec: w.start_sec,
                   endSec: w.end_sec,
@@ -361,7 +361,7 @@ describe('Leopard Binding', function () {
                 pcm,
                 testParam.transcript,
                 testParam.error_rate,
-                testParam.words.map((w: any) => ({
+                testParam.words.filter((w: any) => w.punct === false ).map((w: any) => ({
                   word: w.word,
                   startSec: w.start_sec,
                   endSec: w.end_sec,
