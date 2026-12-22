@@ -94,16 +94,16 @@ namespace LeopardTest
                 {
                     WordJson[] wordsJson = testDataJson.language_tests[i].words;
 
-                    int nonPuctuationWords = 0;
+                    int nonPunctuationWords = 0;
                     for (int j = 0; j < wordsJson.Length; j++)
                     {
                         if (wordsJson[j].punct == false)
                         {
-                            nonPuctuationWords = nonPuctuationWords + 1;
+                            nonPunctuationWords = nonPunctuationWords + 1;
                         }
                     }
 
-                    LeopardWord[] words = new LeopardWord[nonPuctuationWords];
+                    LeopardWord[] words = new LeopardWord[nonPunctuationWords];
                     LeopardWord[] wordsPunctuation = new LeopardWord[wordsJson.Length];
                     int k = 0;
                     for (int j = 0; j < wordsJson.Length; j++)
