@@ -92,15 +92,31 @@ namespace LeopardTest
                 for (int i = 0; i < testDataJson.language_tests.Length; i++)
                 {
                     WordJson[] wordsJson = testDataJson.language_tests[i].words;
-                    LeopardWord[] words = new LeopardWord[wordsJson.Length];
+
+                    int nonPuctuationWords = 0;
                     for (int j = 0; j < wordsJson.Length; j++)
                     {
-                        words[j] = new LeopardWord(
+                        if (wordsJson[j].punct == false) {
+                            nonPuctuationWords = nonPuctuationWords + 1;
+                        }
+                    }
+
+                    LeopardWord[] words = new LeopardWord[nonPuctuationWords];
+                    LeopardWord[] wordsPunctuation = new LeopardWord[wordsJson.Length];
+                    int k = 0;
+                    for (int j = 0; j < wordsJson.Length; j++)
+                    {
+                        LeopardWord word = new LeopardWord(
                             wordsJson[j].word,
                             wordsJson[j].confidence,
                             wordsJson[j].start_sec,
                             wordsJson[j].end_sec,
                             wordsJson[j].speaker_tag);
+                        wordsPunctuation[j] = word;
+                        if (wordsJson[j].punct == false) {
+                            words[k] = word;
+                            k = k + 1;
+                        }
                     }
                     processTestParameters[i] = new object[]
                     {
@@ -109,7 +125,8 @@ namespace LeopardTest
                         testDataJson.language_tests[i].transcript,
                         testDataJson.language_tests[i].transcript_with_punctuation,
                         testDataJson.language_tests[i].error_rate,
-                        words
+                        words,
+                        wordsPunctuation
                     };
                 }
 
@@ -309,7 +326,8 @@ namespace LeopardTest
             string referenceTranscript,
             string _,
             float targetErrorRate,
-            LeopardWord[] referenceWords)
+            LeopardWord[] referenceWords,
+            LeopardWord[] referenceWordsPunctuation)
         {
             using (Leopard leopard = Leopard.Create(
                        _accessKey,
@@ -335,7 +353,8 @@ namespace LeopardTest
             string referenceTranscript,
             string _,
             float targetErrorRate,
-            LeopardWord[] referenceWords)
+            LeopardWord[] referenceWords,
+            LeopardWord[] referenceWordsPunctuation)
         {
             using (Leopard leopard = Leopard.Create(
                        _accessKey,
@@ -360,7 +379,8 @@ namespace LeopardTest
             string _,
             string referenceTranscript,
             float targetErrorRate,
-            LeopardWord[] referenceWords)
+            LeopardWord[] referenceWords,
+            LeopardWord[] referenceWordsPunctuation)
         {
             using (Leopard leopard = Leopard.Create(
                        _accessKey,
@@ -374,7 +394,7 @@ namespace LeopardTest
                 float errorRate = GetErrorRate(result.TranscriptString.ToUpper(), referenceTranscript.ToUpper());
                 Assert.IsTrue(errorRate < targetErrorRate);
 
-                ValidateMetadata(result.WordArray, referenceWords, false);
+                ValidateMetadata(result.WordArray, referenceWordsPunctuation, false);
             }
         }
 
@@ -386,7 +406,8 @@ namespace LeopardTest
             string referenceTranscript,
             string _,
             float targetErrorRate,
-            LeopardWord[] referenceWords)
+            LeopardWord[] referenceWords,
+            LeopardWord[] referenceWordsPunctuation)
         {
             using (Leopard leopard = Leopard.Create(
                        _accessKey,
