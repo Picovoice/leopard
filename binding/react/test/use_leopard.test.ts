@@ -243,7 +243,7 @@ describe('Leopard binding', () => {
           await runProcTest(
             file,
             testParam.transcript,
-            testParam.words,
+            testParam.words.filter((w: any) => w.punct === false ),
             testParam.error_rate,
             {
               model: {
@@ -282,7 +282,7 @@ describe('Leopard binding', () => {
           await runProcTest(
             file,
             testParam.transcript,
-            testParam.words,
+            testParam.words.filter((w: any) => w.punct === false ),
             testParam.error_rate,
             {
               enableDiarization: true,
@@ -337,7 +337,7 @@ describe('Leopard binding', () => {
 
           validateMetadata(
             result.current.result!.words,
-            expectedWords.map((w: any) => ({
+            expectedWords.filter((w: any) => w.punct === false ).map((w: any) => ({
               word: w.word,
               startSec: w.start_sec,
               endSec: w.end_sec,
