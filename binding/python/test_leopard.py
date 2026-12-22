@@ -85,7 +85,8 @@ class LeopardTestCase(unittest.TestCase):
             expected_transcript: str,
             _: str,
             error_rate: float,
-            expected_words: Sequence[Leopard.Word]):
+            expected_words: Sequence[Leopard.Word],
+            expected_words_punctuation: Sequence[Leopard.Word]):
         o = None
 
         try:
@@ -119,7 +120,8 @@ class LeopardTestCase(unittest.TestCase):
             expected_transcript: str,
             _: str,
             error_rate: float,
-            expected_words: Sequence[Leopard.Word]):
+            expected_words: Sequence[Leopard.Word],
+            expected_words_punctuation: Sequence[Leopard.Word]):
         o = None
 
         try:
@@ -149,7 +151,8 @@ class LeopardTestCase(unittest.TestCase):
             _: str,
             expected_transcript_with_punctuation: str,
             error_rate: float,
-            expected_words: Sequence[Leopard.Word]):
+            expected_words: Sequence[Leopard.Word],
+            expected_words_punctuation: Sequence[Leopard.Word]):
         o = None
 
         try:
@@ -166,7 +169,7 @@ class LeopardTestCase(unittest.TestCase):
             self.assertLessEqual(
                 get_word_error_rate(transcript, expected_transcript_with_punctuation, use_cer),
                 error_rate)
-            self._validate_metadata(words, expected_words)
+            self._validate_metadata(words, expected_words_punctuation)
 
         finally:
             if o is not None:
@@ -180,7 +183,8 @@ class LeopardTestCase(unittest.TestCase):
             expected_transcript: str,
             _: str,
             error_rate: float,
-            expected_words: Sequence[Leopard.Word]):
+            expected_words: Sequence[Leopard.Word],
+            expected_words_punctuation: Sequence[Leopard.Word]):
         o = None
 
         try:
