@@ -75,6 +75,7 @@ namespace LeopardTest
             public float end_sec { get; set; }
             public float confidence { get; set; }
             public Int32 speaker_tag { get; set; }
+            public bool punct { get; set; }
         }
 
         private static TestJson LoadJsonTestData()
