@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -18,6 +18,8 @@
 		1E5B7B202800E2E300F8BDDB /* leopard_params.pv in Resources */ = {isa = PBXBuildFile; fileRef = 1E5B7B1F2800E2E300F8BDDB /* leopard_params.pv */; };
 		1E9C52252EEA341100860AA4 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 1E9C52242EEA341100860AA4 /* Leopard */; };
 		1EE706482EF3792800D7B1A1 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 1EE706462EF3792800D7B1A1 /* Leopard */; };
+		3463F6AF30DB1FD4002494DC /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 3463F6AE30DB1FD4002494DC /* Leopard */; };
+		3463F6B130DB1FD8002494DC /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 3463F6B030DB1FD8002494DC /* Leopard */; };
 		C7C8601229CBA3A300EB6E87 /* test_resources in Resources */ = {isa = PBXBuildFile; fileRef = C7C8601129CBA3A300EB6E87 /* test_resources */; };
 		E19A093C2D1A248D0088A996 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = E19A093B2D1A248D0088A996 /* Leopard */; };
 /* End PBXBuildFile section */
@@ -73,7 +75,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1EE7064A2EF3793400D7B1A1 /* Leopard in Frameworks */,
+				3463F6AF30DB1FD4002494DC /* Leopard in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -81,7 +83,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1EE7064C2EF3793800D7B1A1 /* Leopard in Frameworks */,
+				3463F6B130DB1FD8002494DC /* Leopard in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -661,6 +663,16 @@
 		};
 		1EE706462EF3792800D7B1A1 /* Leopard */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = Leopard;
+		};
+		3463F6AE30DB1FD4002494DC /* Leopard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1E9C522A2EEA3BE400860AA4 /* XCLocalSwiftPackageReference "../../../../leopard" */;
+			productName = Leopard;
+		};
+		3463F6B030DB1FD8002494DC /* Leopard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1E9C522A2EEA3BE400860AA4 /* XCLocalSwiftPackageReference "../../../../leopard" */;
 			productName = Leopard;
 		};
 		E19A093B2D1A248D0088A996 /* Leopard */ = {
