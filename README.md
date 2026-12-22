@@ -674,7 +674,6 @@ function App(props) {
 * Added true-casing by default for transcription results
 * Added option to enable automatic punctuation insertion
 * Word timestamps and confidence returned as part of transcription
-* Support for 3gp (AMR) and MP4/m4a (AAC) audio files
 * Leopard Web SDK release
 
 ### v1.0.0 - January 10th, 2022

@@ -137,8 +137,8 @@ class Leopard {
 
   /// Processes given audio data and returns its transcription.
   ///
-  /// [path] Absolute path to the audio file. The supported formats are: `3gp (AMR)`, `FLAC`,
-  ///        `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+  /// [path] Absolute path to the audio file. The supported formats are: `FLAC`,
+  ///        `MP3`, `Ogg`, `WAV` and `WebM`.
   ///
   /// returns LeopardTranscript object which contains the transcription results of the engine.
   Future<LeopardTranscript> processFile(String path) async {
