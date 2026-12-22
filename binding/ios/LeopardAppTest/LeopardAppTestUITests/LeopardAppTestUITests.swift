@@ -166,7 +166,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: filterWords(words:expectedWords, punct:enableAutomaticPunctuation),
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
@@ -201,7 +201,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: filterWords(words:expectedWords, punct:enableAutomaticPunctuation),
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
@@ -236,7 +236,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: filterWords(words:expectedWords, punct:enableAutomaticPunctuation),
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
