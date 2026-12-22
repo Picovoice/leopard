@@ -661,21 +661,6 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = Leopard;
 		};
-		1EE706472EF3792800D7B1A1 /* Leopard */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 1EE706462EF3792800D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */;
-			productName = Leopard;
-		};
-		1EE706492EF3793400D7B1A1 /* Leopard */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 1EE706462EF3792800D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */;
-			productName = Leopard;
-		};
-		1EE7064B2EF3793800D7B1A1 /* Leopard */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 1EE706462EF3792800D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */;
-			productName = Leopard;
-		};
 		E19A093B2D1A248D0088A996 /* Leopard */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Leopard;

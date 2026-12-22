@@ -378,10 +378,6 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = Leopard;
 		};
-		1EE7064D2EF37A5200D7B1A1 /* Leopard */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Leopard;
-		};
 		E19A09422D1A24BA0088A996 /* Leopard */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Leopard;
