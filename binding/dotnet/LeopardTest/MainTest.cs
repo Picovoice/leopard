@@ -97,7 +97,8 @@ namespace LeopardTest
                     int nonPuctuationWords = 0;
                     for (int j = 0; j < wordsJson.Length; j++)
                     {
-                        if (wordsJson[j].punct == false) {
+                        if (wordsJson[j].punct == false)
+                        {
                             nonPuctuationWords = nonPuctuationWords + 1;
                         }
                     }
@@ -114,7 +115,8 @@ namespace LeopardTest
                             wordsJson[j].end_sec,
                             wordsJson[j].speaker_tag);
                         wordsPunctuation[j] = word;
-                        if (wordsJson[j].punct == false) {
+                        if (wordsJson[j].punct == false)
+                        {
                             words[k] = word;
                             k = k + 1;
                         }
