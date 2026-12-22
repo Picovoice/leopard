@@ -136,7 +136,7 @@ packages:
       path: "../../binding/flutter"
       relative: true
     source: path
-    version: "3.0.0"
+    version: "3.1.0"
   lints:
     dependency: transitive
     description:
