@@ -162,7 +162,8 @@ describe('successful processes', () => {
       _: string,
       errorRate: number,
       audioFile: string,
-      words: LeopardWord[]
+      words: LeopardWord[],
+      words_punctuation: LeopardWord[]
     ) => {
       testLeopardProcess(
         language,
@@ -184,7 +185,8 @@ describe('successful processes', () => {
       _: string,
       errorRate: number,
       audioFile: string,
-      words: LeopardWord[]
+      words: LeopardWord[],
+      words_punctuation: LeopardWord[]
     ) => {
       testLeopardProcessFile(
         language,
@@ -206,7 +208,8 @@ describe('successful processes', () => {
       transcript: string,
       errorRate: number,
       audioFile: string,
-      words: LeopardWord[]
+      words: LeopardWord[],
+      words_punctuation: LeopardWord[]
     ) => {
       testLeopardProcessFile(
         language,
@@ -215,7 +218,7 @@ describe('successful processes', () => {
         false,
         errorRate,
         audioFile,
-        words
+        words_punctuation
       );
     }
   );
@@ -227,7 +230,8 @@ describe('successful processes', () => {
       _: string,
       errorRate: number,
       audioFile: string,
-      words: LeopardWord[]
+      words: LeopardWord[],
+      words_punctuation: LeopardWord[]
     ) => {
       testLeopardProcessFile(
         language,
