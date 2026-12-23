@@ -4,11 +4,6 @@ plugins {
 
 repositories {
     mavenCentral()
-    // ******** TODO: REMOVE THIS ********
-    flatDir {
-        dirs '../../binding/java/build/libs'
-    }
-    // ******** TODO: REMOVE THIS ********
 }
 
 sourceSets {
@@ -20,8 +15,7 @@ sourceSets {
 }
 
 dependencies {
-    // implementation 'ai.picovoice:leopard-java:3.1.0'
-    implementation name: 'Leopard'
+    implementation 'ai.picovoice:leopard-java:3.1.0'
     implementation 'commons-cli:commons-cli:1.4'
 }
 
