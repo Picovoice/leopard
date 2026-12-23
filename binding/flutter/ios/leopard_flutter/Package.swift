@@ -8,10 +8,10 @@ let package = Package(
     products: [
         .library(
             name: "leopard-flutter",
-            targets: ["leopard-flutter"]
+            targets: ["leopard_flutter"]
         )
     ],
-    depdendencies: [
+    dependencies: [
         .package(url: "https://github.com/Picovoice/leopard.git", exact: "3.1.0")
     ],
     targets: [
@@ -20,6 +20,10 @@ let package = Package(
             dependencies: [
                 .product(name: "Leopard", package: "leopard")
             ],
+            exclude: [
+                "LeopardPlugin.h",
+                "LeopardPlugin.m"
+            ]
         )
     ]
 )

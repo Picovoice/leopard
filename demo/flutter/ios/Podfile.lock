@@ -3,24 +3,11 @@ PODS:
   - flutter_voice_processor (1.1.2):
     - Flutter
     - ios-voice-processor (~> 1.2.0)
-  - integration_test (0.0.1):
-    - Flutter
   - ios-voice-processor (1.2.0)
-  - Leopard-iOS (3.1.1)
-  - leopard_flutter (3.1.1):
-    - Flutter
-    - Leopard-iOS (~> 3.1.0)
-  - path_provider_foundation (0.0.1):
-    - Flutter
-    - FlutterMacOS
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
   - flutter_voice_processor (from `.symlinks/plugins/flutter_voice_processor/ios`)
-  - integration_test (from `.symlinks/plugins/integration_test/ios`)
-  - Leopard-iOS (from `../../../`)
-  - leopard_flutter (from `.symlinks/plugins/leopard_flutter/ios`)
-  - path_provider_foundation (from `.symlinks/plugins/path_provider_foundation/darwin`)
 
 SPEC REPOS:
   trunk:
@@ -31,24 +18,12 @@ EXTERNAL SOURCES:
     :path: Flutter
   flutter_voice_processor:
     :path: ".symlinks/plugins/flutter_voice_processor/ios"
-  integration_test:
-    :path: ".symlinks/plugins/integration_test/ios"
-  Leopard-iOS:
-    :path: "../../../"
-  leopard_flutter:
-    :path: ".symlinks/plugins/leopard_flutter/ios"
-  path_provider_foundation:
-    :path: ".symlinks/plugins/path_provider_foundation/darwin"
 
 SPEC CHECKSUMS:
   Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
   flutter_voice_processor: f60363f959515eaebc35bcaaf26017596c953fc6
-  integration_test: 4a889634ef21a45d28d50d622cf412dc6d9f586e
   ios-voice-processor: 6b5ca08962f39e434fe39dca0f483d923a3b1b97
-  Leopard-iOS: 1b6bf38660730961fea0dfc9ddb5ddd38c027b30
-  leopard_flutter: 570eced04b4025a4eb922f20ff5bbe67af9d1b2a
-  path_provider_foundation: bb55f6dbba17d0dccd6737fe6f7f34fbd0376880
 
-PODFILE CHECKSUM: 1fade3cff89162fce36a6ec9e3dcf80865df8376
+PODFILE CHECKSUM: 99df2970a3929cfbc203f74aacc7a48e9270cbf2
 
 COCOAPODS: 1.16.2
