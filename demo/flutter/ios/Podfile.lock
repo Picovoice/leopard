@@ -6,8 +6,8 @@ PODS:
   - integration_test (0.0.1):
     - Flutter
   - ios-voice-processor (1.2.0)
-  - Leopard-iOS (3.1.0)
-  - leopard_flutter (3.1.0):
+  - Leopard-iOS (3.1.1)
+  - leopard_flutter (3.1.1):
     - Flutter
     - Leopard-iOS (~> 3.1.0)
   - path_provider_foundation (0.0.1):
