@@ -133,9 +133,10 @@ packages:
   leopard_flutter:
     dependency: "direct main"
     description:
-      path: "../../binding/flutter"
-      relative: true
-    source: path
+      name: leopard_flutter
+      sha256: "1c58e24b7427826e9953a65665de182c13f5b680ef18c195fb48748460b444a6"
+      url: "https://pub.dev"
+    source: hosted
     version: "3.1.1"
   lints:
     dependency: transitive
