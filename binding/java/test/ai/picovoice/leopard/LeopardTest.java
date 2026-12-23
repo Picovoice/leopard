@@ -78,10 +78,30 @@ public class LeopardTest {
             final float errorRate = testData.get("error_rate").getAsFloat();
 
             final JsonArray wordsJson = testData.getAsJsonArray("words");
-            final LeopardTranscript.Word[] words = new LeopardTranscript.Word[wordsJson.size()];
+
+            int numWordsWithoutPunctuation = 0;
             for (int j = 0; j < wordsJson.size(); j++) {
                 final JsonObject wordJson = wordsJson.get(j).getAsJsonObject();
-                words[j] = new LeopardTranscript.Word(
+                numWordsWithoutPunctuation += wordJson.get("punct").getAsBoolean() ? 0 : 1;
+            }
+
+            final LeopardTranscript.Word[] words = new LeopardTranscript.Word[numWordsWithoutPunctuation];
+            final LeopardTranscript.Word[] wordsWithPunctuation = new LeopardTranscript.Word[wordsJson.size()];
+
+            int wordsIndex = 0;
+            for (int j = 0; j < wordsJson.size(); j++) {
+                final JsonObject wordJson = wordsJson.get(j).getAsJsonObject();
+                if (!wordJson.get("punct").getAsBoolean()) {
+                    words[wordsIndex] = new LeopardTranscript.Word(
+                            wordJson.get("word").getAsString(),
+                            wordJson.get("confidence").getAsFloat(),
+                            wordJson.get("start_sec").getAsFloat(),
+                            wordJson.get("end_sec").getAsFloat(),
+                            wordJson.get("speaker_tag").getAsInt());
+                    wordsIndex++;
+                }
+
+                wordsWithPunctuation[j] = new LeopardTranscript.Word(
                         wordJson.get("word").getAsString(),
                         wordJson.get("confidence").getAsFloat(),
                         wordJson.get("start_sec").getAsFloat(),
@@ -94,7 +114,8 @@ public class LeopardTest {
                     transcript,
                     transcriptWithPunctuation,
                     errorRate,
-                    words);
+                    words,
+                    wordsWithPunctuation);
         }
         return processTestData;
     }
@@ -136,7 +157,6 @@ public class LeopardTest {
     }
 
     private static short[] readAudioFile(String testAudioPath) throws Exception {
-
         File testAudioFile = new File(testAudioPath);
         AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(testAudioFile);
 
@@ -186,7 +206,7 @@ public class LeopardTest {
                     true,
                     false,
                     processTestDataItem.errorRate,
-                    processTestDataItem.words));
+                    processTestDataItem.wordsWithPunctuation));
             testArgs.add(Arguments.of(
                     processTestDataItem.language,
                     processTestDataItem.audioFile,
@@ -378,6 +398,7 @@ public class LeopardTest {
         public final String transcriptWithPunctuation;
         public final float errorRate;
         public final LeopardTranscript.Word[] words;
+        public final LeopardTranscript.Word[] wordsWithPunctuation;
 
         public ProcessTestData(
                 String language,
@@ -385,13 +406,15 @@ public class LeopardTest {
                 String transcript,
                 String transcriptWithPunctuation,
                 float errorRate,
-                LeopardTranscript.Word[] words) {
+                LeopardTranscript.Word[] words,
+                LeopardTranscript.Word[] wordsWithPunctuation) {
             this.language = language;
             this.audioFile = audioFile;
             this.transcript = transcript;
             this.transcriptWithPunctuation = transcriptWithPunctuation;
             this.errorRate = errorRate;
             this.words = words;
+            this.wordsWithPunctuation = wordsWithPunctuation;
         }
     }
 
