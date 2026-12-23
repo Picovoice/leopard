@@ -10,7 +10,6 @@ pluginManagement {
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
 
     repositories {
-        mavenLocal()  // TODO: REMOVE THIS
         google()
         mavenCentral()
         gradlePluginPortal()

@@ -3,7 +3,6 @@ version '3.1.0'
 
 buildscript {
     repositories {
-        mavenLocal()  // TODO: REMOVE THIS
         google()
         mavenCentral()
     }
@@ -15,7 +14,6 @@ buildscript {
 
 rootProject.allprojects {
     repositories {
-        mavenLocal()  // TODO: REMOVE THIS
         google()
         mavenCentral()
     }

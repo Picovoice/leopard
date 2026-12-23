@@ -17,7 +17,6 @@ publishing {
         }
     }
     repositories {
-        mavenLocal()
     }
 }
 

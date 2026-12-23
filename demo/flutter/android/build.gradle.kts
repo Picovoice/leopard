@@ -1,6 +1,5 @@
 allprojects {
     repositories {
-        mavenLocal()  // TODO: REMOVE THIS
         google()
         mavenCentral()
     }
