@@ -25,7 +25,6 @@
 /* Begin PBXFileReference section */
 		02112C5A25CCC1C800003A93 /* PvLeopard.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = PvLeopard.xcframework; sourceTree = "<group>"; };
 		134814201AA4EA6300B7C361 /* libLeopard.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libLeopard.a; sourceTree = BUILT_PRODUCTS_DIR; };
-		B3E7B5891CC2AC0600A0062D /* Leopard.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Leopard.m; sourceTree = "<group>"; };
 		F4FF95D5245B92E700C19C63 /* Leopard-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Leopard-Bridging-Header.h"; sourceTree = "<group>"; };
 		F4FF95D6245B92E800C19C63 /* Leopard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Leopard.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -68,7 +67,6 @@
 			isa = PBXGroup;
 			children = (
 				F4FF95D6245B92E800C19C63 /* Leopard.swift */,
-				B3E7B5891CC2AC0600A0062D /* Leopard.m */,
 				F4FF95D5245B92E700C19C63 /* Leopard-Bridging-Header.h */,
 				134814211AA4EA7D00B7C361 /* Products */,
 				0212DAF9254CCFE1001A11F3 /* Frameworks */,
