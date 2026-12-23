@@ -146,5 +146,8 @@
       "module",
       "typescript"
     ]
+  },
+  "swiftpmConfig": {
+    "name": "LeopardReactNative"
   }
 }
