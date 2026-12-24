@@ -66,6 +66,7 @@
     "react-native-safe-area-context": "^5.5.2",
     "react-test-renderer": "19.3.0",
     "release-it": "^15.4.1",
+    "patch-package": "^8.0.1",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
