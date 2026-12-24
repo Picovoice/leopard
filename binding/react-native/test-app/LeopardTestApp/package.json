@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@picovoice/leopard-react-native": "../../pkg/picovoice-leopard-react-native-3.1.0.tgz",
-    "@picovoice/react-native-voice-processor": "../../../../../react-native-voice-processor/pkg/picovoice-react-native-voice-processor-1.2.4.tgz",
+    "@picovoice/react-native-voice-processor": "../../picovoice-react-native-voice-processor-1.2.4.tgz",
     "base-64": "^1.0.0",
     "react": "19.3.0",
     "react-native": "0.89.1",
