@@ -22,6 +22,7 @@ type TestWord = {
   end_sec: number;
   confidence: number;
   speaker_tag: number;
+  punct: boolean;
 };
 
 const levenshteinDistance = (words1: string[], words2: string[]) => {
@@ -307,7 +308,7 @@ async function languageTests(): Promise<Result[]> {
       testParam.language,
       testParam.audio_file,
       testParam.transcript,
-      testParam.words,
+      testParam.words.filter((w: any) => w.punct === false),
       testParam.error_rate,
     );
     result.testName = `Process test for '${testParam.language}'`;
@@ -336,7 +337,7 @@ async function languageTests(): Promise<Result[]> {
       testParam.language,
       testParam.audio_file,
       testParam.transcript,
-      testParam.words,
+      testParam.words.filter((w: any) => w.punct === false),
       testParam.error_rate,
       {
         asFile: true,
@@ -352,7 +353,7 @@ async function languageTests(): Promise<Result[]> {
       testParam.language,
       testParam.audio_file,
       testParam.transcript,
-      testParam.words,
+      testParam.words.filter((w: any) => w.punct === false),
       testParam.error_rate,
       {
         enableDiarization: true,
