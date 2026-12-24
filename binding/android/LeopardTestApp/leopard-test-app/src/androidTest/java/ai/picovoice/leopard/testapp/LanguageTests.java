@@ -54,6 +54,9 @@ public class LanguageTests extends BaseTest {
     @Parameterized.Parameter(value = 6)
     public LeopardTranscript.Word[] expectedWords;
 
+    @Parameterized.Parameter(value = 7)
+    public LeopardTranscript.Word[] expectedWordsWithPunctuation;
+
     @Parameterized.Parameters(name = "{0}")
     public static Collection<Object[]> initParameters() throws IOException {
         String testDataJsonString = getTestDataString();
@@ -82,7 +85,16 @@ public class LanguageTests extends BaseTest {
                 modelFile = String.format("leopard_params_%s.pv", language);
             }
 
-            LeopardTranscript.Word[] paramWords = new LeopardTranscript.Word[words.size()];
+            int numWordsWithoutPunctuation = 0;
+            for (int j = 0; j < words.size(); j++) {
+                JsonObject wordObject = words.get(j).getAsJsonObject();
+                boolean punct = wordObject.get("punct").getAsBoolean();
+                numWordsWithoutPunctuation += punct ? 0 : 1;
+            }
+
+            int paramWordsIndex = 0;
+            LeopardTranscript.Word[] paramWords = new LeopardTranscript.Word[numWordsWithoutPunctuation];
+            LeopardTranscript.Word[] wordsWithPunctuation = new LeopardTranscript.Word[words.size()];
             for (int j = 0; j < words.size(); j++) {
                 JsonObject wordObject = words.get(j).getAsJsonObject();
 
@@ -91,8 +103,20 @@ public class LanguageTests extends BaseTest {
                 float startSec = wordObject.get("start_sec").getAsFloat();
                 float endSec = wordObject.get("end_sec").getAsFloat();
                 int speakerTag = wordObject.get("speaker_tag").getAsInt();
+                boolean punct = wordObject.get("punct").getAsBoolean();
 
-                paramWords[j] = new LeopardTranscript.Word(
+                if (!punct) {
+                    paramWords[paramWordsIndex] = new LeopardTranscript.Word(
+                        word,
+                        confidence,
+                        startSec,
+                        endSec,
+                        speakerTag
+                    );
+                    paramWordsIndex++;
+                }
+
+                wordsWithPunctuation[j] = new LeopardTranscript.Word(
                         word,
                         confidence,
                         startSec,
@@ -108,7 +132,8 @@ public class LanguageTests extends BaseTest {
                     transcript,
                     transcriptWithPunctuation,
                     errorRate,
-                    paramWords
+                    paramWords,
+                    wordsWithPunctuation
             });
         }
 
@@ -158,7 +183,7 @@ public class LanguageTests extends BaseTest {
 
         validateMetadata(
                 result.getWordArray(),
-                expectedWords,
+                expectedWordsWithPunctuation,
                 false
         );
 

@@ -39,8 +39,17 @@ def load_test_data() -> List[Tuple[str, str, str, List[str], float]]:
                     end_sec=x['end_sec'],
                     confidence=x['confidence'],
                     speaker_tag=x['speaker_tag'])
+                for x in t['words'] if x['punct'] is False
+            ],
+            [
+                Leopard.Word(
+                    word=x['word'],
+                    start_sec=x['start_sec'],
+                    end_sec=x['end_sec'],
+                    confidence=x['confidence'],
+                    speaker_tag=x['speaker_tag'])
                 for x in t['words']
-            ]
+            ],
         )
         for t in test_data['language_tests']
     ]

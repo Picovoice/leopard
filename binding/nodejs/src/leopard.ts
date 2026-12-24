@@ -207,7 +207,7 @@ export class Leopard {
    *
    * @param {string} audioPath Absolute path to the audio file.
    * The file needs to have a sample rate equal to or greater than `.sampleRate`.
-   * The supported formats are: `FLAC`, `MP3`, `Ogg`, `WAV`, `WebM`, `MP4/m4a (AAC)`, and `3gp (AMR)`
+   * The supported formats are: `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`
    * @returns {LeopardTranscript} object which contains the transcription results of the engine.
    */
   processFile(audioPath: string): LeopardTranscript {

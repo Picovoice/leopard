@@ -1,5 +1,5 @@
 group 'ai.picovoice.flutter.leopard'
-version '3.0.0'
+version '3.1.0'
 
 buildscript {
     repositories {
@@ -44,5 +44,5 @@ android {
 }
 
 dependencies {
-    implementation 'ai.picovoice:leopard-android:3.0.0'
+    implementation 'ai.picovoice:leopard-android:3.1.0'
 }

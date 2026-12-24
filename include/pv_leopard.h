@@ -98,7 +98,7 @@ PV_API pv_status_t pv_leopard_process(
  *
  * @param object Leopard object.
  * @param audio_path Absolute path to the audio file. The file needs to have a sample rate equal to or greater than
- * `pv_sample_rate()`. The supported formats are: `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV`, `WebM`.
+ * `pv_sample_rate()`. The supported formats are: `FLAC`, `MP3`, `Ogg`, `WAV`, `WebM`.
  * Files with stereo audio are mixed into a single mono channel and then processed.
  * @param[out] transcript Inferred transcription.
  * @param[out] num_words Number of transcribed words
