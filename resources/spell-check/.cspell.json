@@ -75,6 +75,7 @@
     "**/demo/react-native/LeopardDemo/Gemfile",
     "**/ReactNativeSPM/**/*.sh",
     "**/*.patch",
+    "**/Package.swift",
 
     // test
     "**/test_data.json",
