@@ -39,5 +39,8 @@ jobs:
       working-directory: binding/react-native
 
     - name: Run Demo Linter
-      run: yarn && yarn lint
+      run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
+        yarn && yarn lint
       working-directory: demo/react-native/LeopardDemo
