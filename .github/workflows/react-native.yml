@@ -43,8 +43,6 @@ jobs:
     - name: Install dependencies
       run: |
         yarn install
-        yarn patch-package
-        yarn react-native spm update
 
     - name: Build
       run: yarn prepare
