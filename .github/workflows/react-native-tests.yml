@@ -34,6 +34,10 @@ jobs:
       with:
         submodules: 'recursive'
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Pre-build dependencies
       run: |
         yarn install
@@ -60,14 +64,16 @@ jobs:
       with:
         submodules: 'recursive'
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Pre-build dependencies
       run: |
         yarn install
+        yarn patch-package
+        yarn react-native spm update
         ./copy_test_resources.sh
-
-    - name: Cocoapods install
-      working-directory: binding/react-native/test-app/LeopardTestApp/ios
-      run: pod install --repo-update
 
     - name: Inject AppID
       run: sed -i '.bak' 's:{TESTING_ACCESS_KEY_HERE}:${{secrets.PV_VALID_ACCESS_KEY}}:' Tests.ts
