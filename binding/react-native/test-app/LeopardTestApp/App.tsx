@@ -19,9 +19,17 @@ import {
   useColorScheme,
   View,
 } from 'react-native';
-import {Colors} from 'react-native/Libraries/NewAppScreen';
 
 import {runLeopardTests, Result} from './Tests';
+
+const Colors = {
+  white: '#FFFFFF',
+  black: '#000000',
+  light: '#F3F3F3',
+  dark: '#444444',
+  lighter: '#F9F9F9',
+  darker: '#222222',
+};
 
 function printResults(results: Result[]) {
   return results.map(result => {

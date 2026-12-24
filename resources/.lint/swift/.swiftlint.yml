@@ -10,3 +10,5 @@ disabled_rules:
 excluded:
   - ${PWD}/**/Pods
   - ${PWD}/**/node_modules
+  - ${PWD}/**/Package.swift
+  - ${PWD}/**/GeneratedAssetSymbols.swift

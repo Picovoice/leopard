@@ -5,41 +5,45 @@
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",
+    "ios:clear-prebuild-caches": "rm -rf $HOME/Library/Caches/ReactNative",
     "lint": "eslint .",
     "start": "react-native start",
     "test": "jest"
   },
   "dependencies": {
-    "@picovoice/leopard-react-native": "file:../../",
-    "@picovoice/react-native-voice-processor": "1.2.3",
+    "@picovoice/leopard-react-native": "../../pkg/picovoice-leopard-react-native-3.1.0.tgz",
+    "@picovoice/react-native-voice-processor": "../../picovoice-react-native-voice-processor-1.2.4.tgz",
     "base-64": "^1.0.0",
-    "react": "19.0.0",
-    "react-native": "0.78.0",
+    "react": "19.3.0",
+    "react-native": "0.89.1",
     "react-native-fs": "^2.20.0"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
     "@babel/preset-env": "^7.25.3",
     "@babel/runtime": "^7.25.0",
-    "@react-native-community/cli": "20.0.0",
+    "@react-native-community/cli": "21.1.2",
     "@react-native-community/cli-platform-android": "15.0.1",
     "@react-native-community/cli-platform-ios": "15.0.1",
-    "@react-native/babel-preset": "0.78.0",
-    "@react-native/eslint-config": "0.78.0",
-    "@react-native/metro-config": "0.78.0",
-    "@react-native/typescript-config": "0.78.0",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/community-cli-plugin": "0.89.1",
+    "@react-native/eslint-config": "0.89.1",
+    "@react-native/jest-preset": "0.89.1",
+    "@react-native/metro-config": "0.89.1",
+    "@react-native/typescript-config": "0.89.1",
     "@types/jest": "^29.5.13",
-    "@types/react": "^19.0.0",
-    "@types/react-test-renderer": "^19.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-test-renderer": "^19.1.0",
     "detox": "^20.1.1",
     "eslint": "^8.19.0",
     "eslint-plugin-detox": "^1.0.0",
     "jest": "^29.6.3",
+    "patch-package": "^8.0.1",
     "prettier": "2.8.8",
-    "react-test-renderer": "19.0.0",
-    "typescript": "5.0.4"
+    "react-test-renderer": "19.3.0",
+    "typescript": "6.0.3"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.11.0"
   }
 }

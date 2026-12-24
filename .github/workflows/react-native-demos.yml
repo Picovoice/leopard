@@ -25,11 +25,11 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.x, 22.x, 24.x]
+        node-version: [22.x, 24.x]
 
     steps:
     - uses: actions/checkout@v3
-    
+
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
@@ -41,8 +41,15 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Install dependencies
-      run: yarn android-install
+      run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
+        yarn android-install
 
     - name: Build bundle
       run: yarn android-bundle en
@@ -56,7 +63,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.x, 22.x, 24.x]
+        node-version: [22.x, 24.x]
 
     steps:
     - uses: actions/checkout@v3
@@ -66,8 +73,17 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Install dependencies
-      run: yarn ios-install
+      run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
+        yarn install
+        yarn patch-package
+        yarn react-native spm update
 
     - name: Build bundle
       run: yarn ios-bundle es

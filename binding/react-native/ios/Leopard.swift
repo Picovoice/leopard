@@ -10,9 +10,10 @@
 //
 
 import Leopard
+import React
 
 @objc(PvLeopard)
-class PvLeopard: NSObject {
+public class PvLeopard: NSObject {
     private var leopardPool: [String: Leopard] = [:]
 
     override init() {
