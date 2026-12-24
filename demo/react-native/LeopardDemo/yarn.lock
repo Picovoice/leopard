@@ -1601,11 +1601,13 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@picovoice/leopard-react-native@file:../../../binding/react-native":
+"@picovoice/leopard-react-native@../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz":
   version "3.1.0"
+  resolved "../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz#4dd2332368b20c86800735f9273dec712ae22daa"
 
-"@picovoice/react-native-voice-processor@file:../../../../react-native-voice-processor":
+"@picovoice/react-native-voice-processor@../../../binding/react-native/picovoice-react-native-voice-processor-1.2.4.tgz":
   version "1.2.4"
+  resolved "../../../binding/react-native/picovoice-react-native-voice-processor-1.2.4.tgz#25500ec73751ff7677124386dfa7b07507c734a7"
 
 "@react-native-community/cli-clean@21.1.2":
   version "21.1.2"
