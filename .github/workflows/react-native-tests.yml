@@ -45,6 +45,8 @@ jobs:
 
     - name: Pre-build dependencies
       run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../pkg/picovoice-leopard-react-native-3.1.0.tgz
         yarn install
         ./copy_test_resources.sh
 
@@ -80,6 +82,8 @@ jobs:
 
     - name: Pre-build dependencies
       run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../pkg/picovoice-leopard-react-native-3.1.0.tgz
         yarn install
         yarn patch-package
         yarn react-native spm update
