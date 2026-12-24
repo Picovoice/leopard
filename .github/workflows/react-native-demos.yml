@@ -36,17 +36,20 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
 
-    - name: Package prep
-      run: yarn install && yarn pkg
-      working-directory: binding/react-native/
-
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v3
       with:
         node-version: ${{ matrix.node-version }}
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Install dependencies
-      run: yarn android-install
+      run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
+        yarn android-install
 
     - name: Build bundle
       run: yarn android-bundle en
@@ -70,8 +73,14 @@ jobs:
       with:
         node-version: ${{ matrix.node-version }}
 
+    - name: Package prep
+      run: yarn install && yarn pkg
+      working-directory: binding/react-native/
+
     - name: Install dependencies
       run: |
+        yarn remove @picovoice/leopard-react-native
+        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
         yarn install
         yarn patch-package
         yarn react-native spm update
