@@ -73,7 +73,7 @@
     "**/binding/react-native/test-app/**/*.mm",
     "**/demo/react-native/patches/*.patch",
     "**/demo/react-native/LeopardDemo/Gemfile",
-    "**/ReactNativeSPM/**.sh",
+    "**/ReactNativeSPM/**/*.sh",
     "**/*.patch",
 
     // test
