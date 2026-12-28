@@ -41,6 +41,7 @@ export function getLanguageTestParameters(): [
   string,
   number,
   string,
+  LeopardWord[],
   LeopardWord[]
 ][] {
   let parametersJson = TEST_DATA_JSON.tests.language_tests;
@@ -50,6 +51,13 @@ export function getLanguageTestParameters(): [
     x.transcript_with_punctuation,
     x.error_rate,
     x.audio_file,
+    x.words.filter((w: any) => w.punct === false ).map((w: any) => ({
+      word: w.word,
+      startSec: w.start_sec,
+      endSec: w.end_sec,
+      confidence: w.confidence,
+      speakerTag: w.speaker_tag,
+    })),
     x.words.map((w: any) => ({
       word: w.word,
       startSec: w.start_sec,

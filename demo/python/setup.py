@@ -31,7 +31,7 @@ with open(os.path.join(os.path.dirname(__file__), "requirements.txt"), "r") as f
 
 setuptools.setup(
     name="pvleoparddemo",
-    version="3.0.1",
+    version="3.1.0",
     author="Picovoice",
     author_email="hello@picovoice.ai",
     description="Leopard speech-to-text engine demos",
@@ -55,6 +55,6 @@ setuptools.setup(
             'leopard_demo_mic=pvleoparddemo.leopard_demo_mic:main',
         ],
     ),
-    python_requires='>=3.9',
+    python_requires='>=3.10',
     keywords="Speech-to-Text, ASR, Speech Recognition, Voice Recognition, Automatic Speech Recognition",
 )

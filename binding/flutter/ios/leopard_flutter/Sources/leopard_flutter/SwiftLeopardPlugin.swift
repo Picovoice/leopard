@@ -161,3 +161,7 @@ public class SwiftLeopardPlugin: NSObject, FlutterPlugin {
         return resultDictionary
     }
 }
+
+#if SWIFT_PACKAGE
+public class LeopardPlugin: SwiftLeopardPlugin {}
+#endif

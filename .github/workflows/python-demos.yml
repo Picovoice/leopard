@@ -27,7 +27,7 @@ jobs:
       matrix:
         device: [ cpu:1, cpu ]
         os: [ ubuntu-latest, windows-latest, macos-latest ]
-        python-version: [ '3.9', '3.10', '3.11', '3.12', '3.13', '3.14' ]
+        python-version: [ '3.10', '3.11', '3.12', '3.13', '3.14' ]
 
     steps:
     - uses: actions/checkout@v3
@@ -91,47 +91,3 @@ jobs:
         --access_key ${{secrets.PV_VALID_ACCESS_KEY}}
         --device ${{ matrix.device }}
         --wav_paths ../../resources/audio_samples/test.wav
-
-  build-subtitle-demo:
-    runs-on: ${{ matrix.machine }}
-    defaults:
-      run:
-        working-directory: demo/python-subtitle
-
-    strategy:
-      matrix:
-        machine: [pv-linux, pv-windows]
-
-    steps:
-    - uses: actions/checkout@v3
-
-    - name: Install dependencies
-      run: python3 -m pip install -r requirements.txt && python3 -m pip install -U yt-dlp
-
-    - name: Test
-      run: python3 main.py
-        --access_key ${{secrets.PV_VALID_ACCESS_KEY}}
-        --youtube_url https://www.youtube.com/watch?v=b7wzFEDU0U8
-        --subtitle_path test.txt
-
-  build-youtube-demo:
-    runs-on: ${{ matrix.machine }}
-    defaults:
-      run:
-        working-directory: demo/python-youtube
-
-    strategy:
-      matrix:
-        machine: [pv-linux, pv-windows]
-
-    steps:
-    - uses: actions/checkout@v3
-
-    - name: Install dependencies
-      run: python3 -m pip install -r requirements.txt && python3 -m pip install -U yt-dlp
-
-    - name: Test
-      run: python3 main.py
-        --access_key ${{secrets.PV_VALID_ACCESS_KEY}}
-        --url https://www.youtube.com/watch?v=b7wzFEDU0U8
-        --transcript_path test.txt

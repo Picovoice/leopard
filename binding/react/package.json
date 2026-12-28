@@ -1,6 +1,6 @@
 {
   "name": "@picovoice/leopard-react",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "React hook for Leopard Web SDK",
   "entry": "src/index.ts",
   "module": "dist/esm/index.js",
@@ -35,7 +35,7 @@
     "test": "cypress run --component"
   },
   "dependencies": {
-    "@picovoice/leopard-web": "3.0.0"
+    "@picovoice/leopard-web": "3.1.0"
   },
   "devDependencies": {
     "@babel/core": "^7.21.3",

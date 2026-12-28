@@ -151,7 +151,7 @@ public class Leopard {
      * Processes given audio data and returns its transcription.
      *
      * @param path Absolute path to the audio file. The supported formats are:
-     *             `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+     *             `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
      * @return LeopardTranscript object which contains the transcription results of the engine.
      * @throws LeopardException if there is an error while processing the audio frame.
      */

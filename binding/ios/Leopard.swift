@@ -255,7 +255,7 @@ public class Leopard {
     ///
     /// - Parameters:
     ///   - audioPath: Absolute path to the audio file. The supported formats are:
-    ///                `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+    ///                `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
     /// - Throws: LeopardError
     /// - Returns: Inferred transcription and sequence of transcribed words with their associated metadata.
     public func processFile(_ audioPath: String) throws -> (transcript: String, words: [LeopardWord]) {
@@ -307,7 +307,7 @@ public class Leopard {
     ///
     /// - Parameters:
     ///   - audioURL: URL to the audio file. The supported formats are:
-    ///              `3gp (AMR)`, `FLAC`, `MP3`, `MP4/m4a (AAC)`, `Ogg`, `WAV` and `WebM`.
+    ///              `FLAC`, `MP3`, `Ogg`, `WAV` and `WebM`.
     /// - Throws: LeopardError
     /// - Returns: Inferred transcription and sequence of transcribed words with their associated metadata.
     public func processFile(_ audioURL: URL) throws -> (transcript: String, words: [LeopardWord]) {

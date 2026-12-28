@@ -42,6 +42,7 @@ jobs:
 
     - name: Install Flutter 3.35.0
       run: |
+        dart pub global activate fvm
         fvm install 3.35.0
         fvm use 3.35.0
 
@@ -74,6 +75,7 @@ jobs:
 
       - name: Install Flutter 3.35.0
         run: |
+          dart pub global activate fvm
           fvm install 3.35.0
           fvm use 3.35.0
 

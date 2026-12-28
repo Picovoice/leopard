@@ -11,11 +11,11 @@
 		1E6041C72A0EC1FE00A10522 /* models in Resources */ = {isa = PBXBuildFile; fileRef = 1E6041C62A0EC1FE00A10522 /* models */; };
 		1E9C52292EEA344B00860AA4 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 1E9C52282EEA344B00860AA4 /* Leopard */; };
 		1E9C522D2EEA3C0200860AA4 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 1E9C522C2EEA3C0200860AA4 /* Leopard */; };
-		1EE7064F2EF37A5200D7B1A1 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 1EE7064E2EF37A5200D7B1A1 /* Leopard */; };
 		32769079E5BC2BA141FA659F /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327695EA9D71F6A29C6D079A /* ViewModel.swift */; };
 		3276967434C9CEBD0AF09237 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 327694975368499C3B7946DD /* Assets.xcassets */; };
 		327698EADFD16D8F70823520 /* LeopardDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327697358B823E5B2EF0FA8C /* LeopardDemoApp.swift */; };
 		32769B2E1B2C5A2A897FFB10 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32769F3923C69C8C0C435CCF /* ContentView.swift */; };
+		3463F6B430DB2DA4002494DC /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 3463F6B330DB2DA4002494DC /* Leopard */; };
 		E19A09432D1A24BA0088A996 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = E19A09422D1A24BA0088A996 /* Leopard */; };
 /* End PBXBuildFile section */
 
@@ -37,7 +37,7 @@
 			files = (
 				1E9C522D2EEA3C0200860AA4 /* Leopard in Frameworks */,
 				1E9C52292EEA344B00860AA4 /* Leopard in Frameworks */,
-				1EE7064F2EF37A5200D7B1A1 /* Leopard in Frameworks */,
+				3463F6B430DB2DA4002494DC /* Leopard in Frameworks */,
 				E19A09432D1A24BA0088A996 /* Leopard in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -119,7 +119,7 @@
 			);
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
-				1EE7064D2EF37A5200D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */,
+				3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -363,12 +363,12 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		1EE7064D2EF37A5200D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */ = {
+		3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/leopard";
 			requirement = {
 				kind = exactVersion;
-				version = 3.0.0;
+				version = 3.1.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -382,9 +382,9 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = Leopard;
 		};
-		1EE7064E2EF37A5200D7B1A1 /* Leopard */ = {
+		3463F6B330DB2DA4002494DC /* Leopard */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 1EE7064D2EF37A5200D7B1A1 /* XCRemoteSwiftPackageReference "leopard" */;
+			package = 3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */;
 			productName = Leopard;
 		};
 		E19A09422D1A24BA0088A996 /* Leopard */ = {

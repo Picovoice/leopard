@@ -186,7 +186,9 @@ void main() {
         String transcript =
             testData['tests']['language_tests'][t]['transcript'];
         List<dynamic> expectedWords =
-            testData['tests']['language_tests'][t]['words'];
+            testData['tests']['language_tests'][t]['words']
+            .where((item) => item['punct'] != true)
+            .toList();
         double errorRate = testData['tests']['language_tests'][t]['error_rate'];
         String audioFile = testData['tests']['language_tests'][t]['audio_file'];
 
@@ -205,7 +207,7 @@ void main() {
         String language = testData['tests']['language_tests'][t]['language'];
         String transcriptWithPunctuation =
             testData['tests']['language_tests'][t]['transcript_with_punctuation'];
-        List<dynamic> expectedWords =
+        List<dynamic> expectedWordsWithPunctuation =
             testData['tests']['language_tests'][t]['words'];
         double errorRate = testData['tests']['language_tests'][t]['error_rate'];
         String audioFile = testData['tests']['language_tests'][t]['audio_file'];
@@ -213,7 +215,7 @@ void main() {
         await runLeopardProcess(
           language,
           transcriptWithPunctuation,
-          expectedWords,
+          expectedWordsWithPunctuation,
           errorRate,
           audioFile,
           enableAutomaticPunctuation: true,
@@ -227,7 +229,9 @@ void main() {
         String transcript =
             testData['tests']['language_tests'][t]['transcript'];
         List<dynamic> expectedWords =
-            testData['tests']['language_tests'][t]['words'];
+            testData['tests']['language_tests'][t]['words']
+            .where((item) => item['punct'] != true)
+            .toList();
         double errorRate = testData['tests']['language_tests'][t]['error_rate'];
         String audioFile = testData['tests']['language_tests'][t]['audio_file'];
 
@@ -250,7 +254,9 @@ void main() {
         String transcript =
             testData['tests']['language_tests'][t]['transcript'];
         List<dynamic> expectedWords =
-            testData['tests']['language_tests'][t]['words'];
+            testData['tests']['language_tests'][t]['words']
+            .where((item) => item['punct'] != true)
+            .toList();
         double errorRate = testData['tests']['language_tests'][t]['error_rate'];
         String audioFile = testData['tests']['language_tests'][t]['audio_file'];
 
@@ -269,7 +275,9 @@ void main() {
       for (int t = 0; t < testData['tests']['diarization_tests'].length; t++) {
         String language = testData['tests']['diarization_tests'][t]['language'];
         List<dynamic> expectedWords =
-            testData['tests']['diarization_tests'][t]['words'];
+            testData['tests']['diarization_tests'][t]['words']
+            .where((item) => item['punct'] != true)
+            .toList();
         String audioFile =
             testData['tests']['diarization_tests'][t]['audio_file'];
 

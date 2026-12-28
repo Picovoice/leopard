@@ -88,6 +88,7 @@ struct LanguageTestWord: Decodable {
     var end_sec: Float
     var confidence: Float
     var speaker_tag: Int
+    var punct: Bool
 }
 
 struct DiarizationTestWord: Decodable {
@@ -119,6 +120,12 @@ class LeopardAppTestUITests: XCTestCase {
             } else {
                 XCTAssert(words[i].speakerTag == -1)
             }
+        }
+    }
+
+    func filterWords(words: [LanguageTestWord], punct: Bool) -> [LanguageTestWord] {
+        return words.filter { word in
+            return punct || !word.punct
         }
     }
 
@@ -159,7 +166,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: expectedWords,
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
@@ -194,7 +201,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: expectedWords,
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
@@ -229,7 +236,7 @@ class LeopardAppTestUITests: XCTestCase {
         }
         validateMetadata(
                 words: result.words,
-                expectedWords: expectedWords,
+                expectedWords: filterWords(words: expectedWords, punct: enableAutomaticPunctuation),
                 enableDiarization: enableDiarization)
     }
 
