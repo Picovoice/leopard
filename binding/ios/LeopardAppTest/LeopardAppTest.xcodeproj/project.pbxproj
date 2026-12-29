@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -240,7 +240,7 @@
 			);
 			mainGroup = 1E00650927CFEF00006FF6E9;
 			packageReferences = (
-				3463F6B530DB2E09002494DC /* XCRemoteSwiftPackageReference "leopard" */,
+				5A3E3A4230E425DD0014A804 /* XCLocalSwiftPackageReference "../../../../leopard" */,
 			);
 			productRefGroup = 1E00651327CFEF00006FF6E9 /* Products */;
 			projectDirPath = "";
@@ -654,18 +654,11 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../../../leopard;
 		};
-/* End XCLocalSwiftPackageReference section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		3463F6B530DB2E09002494DC /* XCRemoteSwiftPackageReference "leopard" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Picovoice/leopard";
-			requirement = {
-				kind = exactVersion;
-				version = 3.1.0;
-			};
+		5A3E3A4230E425DD0014A804 /* XCLocalSwiftPackageReference "../../../../leopard" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../leopard;
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		1E9C52242EEA341100860AA4 /* Leopard */ = {
