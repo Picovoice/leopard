@@ -1605,9 +1605,10 @@
   version "3.1.0"
   resolved "../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz#4dd2332368b20c86800735f9273dec712ae22daa"
 
-"@picovoice/react-native-voice-processor@../../../binding/react-native/picovoice-react-native-voice-processor-1.2.4.tgz":
+"@picovoice/react-native-voice-processor@1.2.4":
   version "1.2.4"
-  resolved "../../../binding/react-native/picovoice-react-native-voice-processor-1.2.4.tgz#25500ec73751ff7677124386dfa7b07507c734a7"
+  resolved "https://registry.yarnpkg.com/@picovoice/react-native-voice-processor/-/react-native-voice-processor-1.2.4.tgz#45cb67cd860d367d9eb85d649509382a6183f0fb"
+  integrity sha512-zFn6fAi5cHCS5xlhCfdfrfQRNYJSIvCY679v6yT2bmOceY2tVnCq09ciVCTXz3YmuC/vg7HH5TItqZ5nC1Ai8w==
 
 "@react-native-community/cli-clean@21.1.2":
   version "21.1.2"
