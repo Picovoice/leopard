@@ -12,9 +12,7 @@ class MainApplication : Application(), ReactApplication {
     override val reactHost: ReactHost by lazy {
         getDefaultReactHost(
             context = applicationContext,
-            packageList = PackageList(this).packages.apply {
-                // Add packages that cannot be autolinked here.
-            },
+            packageList = PackageList(this).packages,
         )
     }
 

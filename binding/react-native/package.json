@@ -39,13 +39,13 @@
     "@commitlint/config-conventional": "^8.3.4",
     "@react-native-community/cli": "21.1.2",
     "@react-native-community/eslint-config": "^3.2.0",
-    "@react-native/babel-preset": "0.89.1",
-    "@react-native/community-cli-plugin": "0.89.1",
-    "@react-native/eslint-config": "0.89.1",
-    "@react-native/jest-preset": "0.89.1",
-    "@react-native/metro-config": "0.89.1",
-    "@react-native/new-app-screen": "0.89.1",
-    "@react-native/typescript-config": "0.89.1",
+    "@react-native/babel-preset": "0.88.2",
+    "@react-native/community-cli-plugin": "0.88.2",
+    "@react-native/eslint-config": "0.88.2",
+    "@react-native/jest-preset": "0.88.2",
+    "@react-native/metro-config": "0.88.2",
+    "@react-native/new-app-screen": "0.88.2",
+    "@react-native/typescript-config": "0.88.2",
     "@release-it/conventional-changelog": "^5.1.1",
     "@types/jest": "^29.5.13",
     "@types/react": "^19.3.0",
@@ -61,7 +61,7 @@
     "pod-install": "^0.1.0",
     "prettier": "2.8.8",
     "react": "^19",
-    "react-native": "^0.89.1",
+    "react-native": "^0.88.2",
     "react-native-builder-bob": "^0.18.3",
     "react-native-safe-area-context": "^5.5.2",
     "react-test-renderer": "19.3.0",
@@ -71,7 +71,7 @@
   },
   "peerDependencies": {
     "react": ">= 19.3",
-    "react-native": ">= 0.89"
+    "react-native": ">= 0.88.2"
   },
   "jest": {
     "preset": "react-native",
