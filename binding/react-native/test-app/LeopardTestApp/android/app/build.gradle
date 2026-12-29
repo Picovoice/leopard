@@ -119,6 +119,8 @@ dependencies {
 
     androidTestImplementation('com.wix:detox:+')
     implementation 'androidx.appcompat:appcompat:1.1.0'
+
+    implementation 'ai.picovoice:leopard-android:3.1.0'
 }
 
 react {
