@@ -1,3 +1,4 @@
-pvleopard==3.1.0
+../../binding/python/dist/pvleopard-4.0.0-py3-none-any.whl
+# pvleopard==4.0.0
 pvrecorder==1.2.4
 tabulate==0.8.10
