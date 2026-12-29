@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -119,7 +119,7 @@
 			);
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
-				3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */,
+				5A3E3A4330E426F50014A804 /* XCLocalSwiftPackageReference "../../../../leopard" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -362,13 +362,20 @@
 		};
 /* End XCConfigurationList section */
 
+/* Begin XCLocalSwiftPackageReference section */
+		5A3E3A4330E426F50014A804 /* XCLocalSwiftPackageReference "../../../../leopard" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../../../leopard;
+		};
+/* End XCLocalSwiftPackageReference section */
+
 /* Begin XCRemoteSwiftPackageReference section */
 		3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Picovoice/leopard";
 			requirement = {
 				kind = exactVersion;
-				version = 3.1.0;
+				version = 4.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
