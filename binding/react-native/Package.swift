@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "LeopardReactNative",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "LeopardReactNative",

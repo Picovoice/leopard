@@ -241,6 +241,8 @@ async function runProcTestCase(
         : getPath(`model_files/leopard_params_${language}.pv`);
     const audioPath = getPath(`audio_samples/${audioFile}`);
 
+    console.error("PICOERIC PROCTEST LEOPARD " + Leopard);
+    console.error("PICOERIC PROCTEST LEOPARD CREATE " + Leopard.create);
     const leopard = await Leopard.create(TEST_ACCESS_KEY, modelPath, DEVICE, {
       enableAutomaticPunctuation: enablePunctuation,
       enableDiarization: enableDiarization
