@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		0718EA4E30E562FC00DB3DA5 /* Assets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 0718EA4D30E562FC00DB3DA5 /* Assets.bundle */; };
+		0770A32130E56BAE00D00D82 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 0770A32030E56BAE00D00D82 /* Leopard */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		17CA21E30A8FFCB9D0FC1E35 /* ReactNativeHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 920F69A9DF98D37C8308D020 /* ReactNativeHeaders */; };
 		1E3F0D0A30BE206500D1A2AE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3F0D0930BE206500D1A2AE /* AppDelegate.swift */; };
@@ -36,6 +37,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0770A32130E56BAE00D00D82 /* Leopard in Frameworks */,
 				94F7C9B714A718310DA6BE9C /* ReactHeaders in Frameworks */,
 				17CA21E30A8FFCB9D0FC1E35 /* ReactNativeHeaders in Frameworks */,
 				69A7AB74931112BD2779B631 /* ReactNativeDependenciesHeaders in Frameworks */,
@@ -115,6 +117,7 @@
 				3AFDEFB917B01458307FDE0A /* Autolinked */,
 				947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */,
 				F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */,
+				0770A32030E56BAE00D00D82 /* Leopard */,
 			);
 			productName = LeopardTestApp;
 			productReference = 13B07F961A680F5B00A75B9A /* LeopardTestApp.app */;
@@ -146,6 +149,7 @@
 				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */,
 				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */,
 				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */,
+				0770A31F30E56BAE00D00D82 /* XCRemoteSwiftPackageReference "leopard" */,
 			);
 			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
 			projectDirPath = "";
@@ -482,7 +486,23 @@
 		};
 /* End XCLocalSwiftPackageReference section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		0770A31F30E56BAE00D00D82 /* XCRemoteSwiftPackageReference "leopard" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/leopard";
+			requirement = {
+				kind = exactVersion;
+				version = 3.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
 /* Begin XCSwiftPackageProductDependency section */
+		0770A32030E56BAE00D00D82 /* Leopard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0770A31F30E56BAE00D00D82 /* XCRemoteSwiftPackageReference "leopard" */;
+			productName = Leopard;
+		};
 		3AFDEFB917B01458307FDE0A /* Autolinked */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */;
