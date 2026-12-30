@@ -46,10 +46,7 @@ jobs:
       working-directory: binding/react-native/
 
     - name: Install dependencies
-      run: |
-        yarn remove @picovoice/leopard-react-native
-        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
-        yarn android-install
+      run: yarn android-install
 
     - name: Build bundle
       run: yarn android-bundle en
@@ -78,12 +75,7 @@ jobs:
       working-directory: binding/react-native/
 
     - name: Install dependencies
-      run: |
-        yarn remove @picovoice/leopard-react-native
-        yarn add ../../../binding/react-native/pkg/picovoice-leopard-react-native-3.1.0.tgz
-        yarn install
-        yarn patch-package
-        yarn react-native spm update
+      run: yarn ios-install
 
     - name: Build bundle
       run: yarn ios-bundle es
