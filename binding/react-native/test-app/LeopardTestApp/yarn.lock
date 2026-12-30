@@ -1393,7 +1393,7 @@
 
 "@picovoice/leopard-react-native@../../pkg/picovoice-leopard-react-native-3.1.0.tgz":
   version "3.1.0"
-  resolved "../../pkg/picovoice-leopard-react-native-3.1.0.tgz#c4ebe85bf39b06f351fe9f7ff9d0acca41a287ff"
+  resolved "../../pkg/picovoice-leopard-react-native-3.1.0.tgz#f56096d018128e23beeef2dbaac2ceb1b3c5341a"
 
 "@react-native-community/cli-clean@20.0.0":
   version "20.0.0"

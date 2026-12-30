@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0718EA5330E5689D00DB3DA5 /* Leopard.m in Sources */ = {isa = PBXBuildFile; fileRef = 0718EA5230E5689D00DB3DA5 /* Leopard.m */; };
 		0770A32430E574DB00D00D82 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 0770A32330E574DB00D00D82 /* Leopard */; };
 		F4FF95D7245B92E800C19C63 /* Leopard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FF95D6245B92E800C19C63 /* Leopard.swift */; };
 /* End PBXBuildFile section */
@@ -157,7 +156,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				F4FF95D7245B92E800C19C63 /* Leopard.swift in Sources */,
-				0718EA5330E5689D00DB3DA5 /* Leopard.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -274,7 +272,7 @@
 					"${SRCROOT}/../../../lib/ios",
 					"$(PROJECT_DIR)/pv_leopard",
 				);
-				OTHER_LDFLAGS = "-ObjC";
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = Leopard;
 				SKIP_INSTALL = YES;
 				SWIFT_INCLUDE_PATHS = "${SRCROOT}";
@@ -299,7 +297,7 @@
 					"${SRCROOT}/../../../lib/ios",
 					"$(PROJECT_DIR)/pv_leopard",
 				);
-				OTHER_LDFLAGS = "-ObjC";
+				OTHER_LDFLAGS = "";
 				PRODUCT_NAME = Leopard;
 				SKIP_INSTALL = YES;
 				SWIFT_INCLUDE_PATHS = "${SRCROOT}";
