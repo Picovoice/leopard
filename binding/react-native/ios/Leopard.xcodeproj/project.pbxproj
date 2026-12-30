@@ -272,7 +272,7 @@
 					"${SRCROOT}/../../../lib/ios",
 					"$(PROJECT_DIR)/pv_leopard",
 				);
-				OTHER_LDFLAGS = "";
+				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = Leopard;
 				SKIP_INSTALL = YES;
 				SWIFT_INCLUDE_PATHS = "${SRCROOT}";
@@ -297,7 +297,7 @@
 					"${SRCROOT}/../../../lib/ios",
 					"$(PROJECT_DIR)/pv_leopard",
 				);
-				OTHER_LDFLAGS = "";
+				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_NAME = Leopard;
 				SKIP_INSTALL = YES;
 				SWIFT_INCLUDE_PATHS = "${SRCROOT}";
