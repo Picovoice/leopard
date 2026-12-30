@@ -22,7 +22,7 @@ index 0000000..619027e
 +let package = Package(
 +    name: "RNFS",
 +    defaultLocalization: "en",
-+    platforms: [.iOS("15.1")],
++    platforms: [.iOS("16.0")],
 +    products: [
 +        .library(name: "RNFS", targets: ["RNFS"]),
 +    ],
