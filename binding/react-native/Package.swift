@@ -22,7 +22,7 @@ let package = Package(
         .target(
             name: "LeopardReactNative",
             dependencies: [
-                .product(name: "Leopard", package: "Leopard-iOS"),
+                .product(name: "Leopard", package: "leopard"),
                 .product(name: "ReactHeaders", package: "ReactNative"),
                 .product(name: "ReactNativeHeaders", package: "ReactNative"),
                 .product(name: "ReactNativeDependenciesHeaders", package: "ReactNative")
