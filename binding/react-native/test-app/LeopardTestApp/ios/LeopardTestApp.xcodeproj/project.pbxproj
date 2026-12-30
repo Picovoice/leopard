@@ -146,9 +146,9 @@
 			);
 			mainGroup = 83CBB9F61A601CBA00E9B192;
 			packageReferences = (
-				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */,
-				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */,
-				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */,
+				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */,
+				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */,
+				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */,
 				0770A31F30E56BAE00D00D82 /* XCRemoteSwiftPackageReference "leopard" */,
 			);
 			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
@@ -373,7 +373,10 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -440,7 +443,10 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -472,15 +478,15 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */ = {
+		27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/xcframeworks;
 		};
-		A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */ = {
+		A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/generated/ios;
 		};
-		C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */ = {
+		C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/generated/autolinking;
 		};
@@ -505,32 +511,32 @@
 		};
 		3AFDEFB917B01458307FDE0A /* Autolinked */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */;
+			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */;
 			productName = Autolinked;
 		};
 		512EBECF5434FD7A6AF7C967 /* ReactHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
 			productName = ReactHeaders;
 		};
 		8332BE36B9C49BD2E49347C1 /* ReactNativeDependenciesHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
 			productName = ReactNativeDependenciesHeaders;
 		};
 		920F69A9DF98D37C8308D020 /* ReactNativeHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
 			productName = ReactNativeHeaders;
 		};
 		947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
 			productName = ReactCodegen;
 		};
 		F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
 			productName = ReactAppDependencyProvider;
 		};
 /* End XCSwiftPackageProductDependency section */
