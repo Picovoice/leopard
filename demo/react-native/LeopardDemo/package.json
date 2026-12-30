@@ -10,6 +10,7 @@
     "android-install": "yarn",
     "android-bundle": "node scripts/run_demo.js bundle --dev false --platform android --entry-file index.js --bundle-output ./android/app/src/main/assets/app.jsbundle --assets-dest ./android/app/src/main/res/",
     "ios-run": "node scripts/run_demo.js run-ios",
+    "ios-install": "yarn",
     "ios-bundle": "node scripts/run_demo.js bundle --dev false --platform ios --entry-file index.js --bundle-output ios/app.jsbundle"
   },
   "dependencies": {
