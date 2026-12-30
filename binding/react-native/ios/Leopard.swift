@@ -50,7 +50,6 @@ public class PvLeopard: NSObject {
             rejecter reject: RCTPromiseRejectBlock) {
 
         do {
-            print("PICOERIC CREATE SWIFT")
             let leopard = try Leopard(
                     accessKey: accessKey,
                     modelPath: modelPath,

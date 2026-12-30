@@ -69,7 +69,6 @@ class Leopard {
     const { enableAutomaticPunctuation = false, enableDiarization = false } =
       options;
     try {
-      console.error("PICOERIC LEOPARDTSX RCTLEOPARD" + RCTLeopard);
       let { handle, sampleRate, version } = await RCTLeopard.create(
         accessKey,
         modelPath,
