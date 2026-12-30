@@ -51,6 +51,7 @@
 		13B07FAE1A68108700A75B9A /* LeopardTestApp */ = {
 			isa = PBXGroup;
 			children = (
+				0718EA4D30E562FC00DB3DA5 /* Assets.bundle */,
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
@@ -69,7 +70,6 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
-				0718EA4D30E562FC00DB3DA5 /* Assets.bundle */,
 				6132EF172BDFF13200BBE14D /* PrivacyInfo.xcprivacy */,
 				13B07FAE1A68108700A75B9A /* LeopardTestApp */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
