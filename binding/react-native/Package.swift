@@ -7,7 +7,7 @@ let package = Package(
     products: [
         .library(
             name: "LeopardReactNative",
-            targets: ["LeopardReactNative"]
+            targets: ["LeopardReactNative", "LeopardReactNativeBridge"]
         )
     ],
     dependencies: [
@@ -30,6 +30,18 @@ let package = Package(
             path: "ios",
             sources: ["Leopard.swift"]
         ),
+        .target(
+            name: "LeopardReactNativeBridge",
+            dependencies: [
+                .product(name: "ReactHeaders", package: "ReactNative"),
+                .product(name: "ReactNativeHeaders", package: "ReactNative"),
+                .product(name: "ReactNativeDependenciesHeaders", package: "ReactNative")
+            ],
+            path: "ios",
+            sources: ["Leopard.m"],
+            publicHeadersPath: "include",
+            linkerSettings: [.unsafeFlags(["-ObjC"])]
+        )
     ],
     swiftLanguageVersions: [.v5],
     cxxLanguageStandard: .cxx17
