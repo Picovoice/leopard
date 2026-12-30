@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0718EA4E30E562FC00DB3DA5 /* Assets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 0718EA4D30E562FC00DB3DA5 /* Assets.bundle */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		17CA21E30A8FFCB9D0FC1E35 /* ReactNativeHeaders in Frameworks */ = {isa = PBXBuildFile; productRef = 920F69A9DF98D37C8308D020 /* ReactNativeHeaders */; };
 		1E3F0D0A30BE206500D1A2AE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E3F0D0930BE206500D1A2AE /* AppDelegate.swift */; };
@@ -20,6 +21,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0718EA4D30E562FC00DB3DA5 /* Assets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = Assets.bundle; path = LeopardTestApp/Assets.bundle; sourceTree = "<group>"; };
 		074F3370C5D61C114F081477 /* ReactNativeSPM.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = ReactNativeSPM.xcconfig; path = ReactNativeSPM/ReactNativeSPM.xcconfig; sourceTree = SOURCE_ROOT; };
 		13B07F961A680F5B00A75B9A /* LeopardTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LeopardTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = LeopardTestApp/Images.xcassets; sourceTree = "<group>"; };
@@ -67,6 +69,7 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
+				0718EA4D30E562FC00DB3DA5 /* Assets.bundle */,
 				6132EF172BDFF13200BBE14D /* PrivacyInfo.xcprivacy */,
 				13B07FAE1A68108700A75B9A /* LeopardTestApp */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
@@ -140,9 +143,9 @@
 			);
 			mainGroup = 83CBB9F61A601CBA00E9B192;
 			packageReferences = (
-				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */,
-				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */,
-				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */,
+				27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */,
+				C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */,
+				A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */,
 			);
 			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
 			projectDirPath = "";
@@ -158,6 +161,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0718EA4E30E562FC00DB3DA5 /* Assets.bundle in Resources */,
 				6132EF182BDFF13200BBE14D /* PrivacyInfo.xcprivacy in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
@@ -365,10 +369,7 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -435,10 +436,7 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
@@ -470,15 +468,15 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */ = {
+		27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/xcframeworks;
 		};
-		A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */ = {
+		A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/generated/ios;
 		};
-		C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */ = {
+		C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = build/generated/autolinking;
 		};
@@ -487,32 +485,32 @@
 /* Begin XCSwiftPackageProductDependency section */
 		3AFDEFB917B01458307FDE0A /* Autolinked */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "autolinking" */;
+			package = C2FECF1430FDAAE3BF355839 /* XCLocalSwiftPackageReference "build/generated/autolinking" */;
 			productName = Autolinked;
 		};
 		512EBECF5434FD7A6AF7C967 /* ReactHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
 			productName = ReactHeaders;
 		};
 		8332BE36B9C49BD2E49347C1 /* ReactNativeDependenciesHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
 			productName = ReactNativeDependenciesHeaders;
 		};
 		920F69A9DF98D37C8308D020 /* ReactNativeHeaders */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "xcframeworks" */;
+			package = 27BDE9D743CB351F53154525 /* XCLocalSwiftPackageReference "build/xcframeworks" */;
 			productName = ReactNativeHeaders;
 		};
 		947DD5EF3BE079FB7F5AFF87 /* ReactCodegen */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */;
 			productName = ReactCodegen;
 		};
 		F3857EDDA38AFC0011322D6D /* ReactAppDependencyProvider */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "ios" */;
+			package = A700952B9A737913514EB28F /* XCLocalSwiftPackageReference "build/generated/ios" */;
 			productName = ReactAppDependencyProvider;
 		};
 /* End XCSwiftPackageProductDependency section */
