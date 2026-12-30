@@ -421,6 +421,8 @@ async function diarizationTests(): Promise<Result[]> {
 }
 
 export async function runLeopardTests(): Promise<Result[]> {
+  console.error("PICOERIC LEOPARD " + Leopard);
+
   const initResults = await initTests();
   const languageResults = await languageTests();
   const diarizationResults = await diarizationTests();

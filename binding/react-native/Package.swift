@@ -12,7 +12,6 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            name: "Leopard-iOS"
             url: "https://github.com/Picovoice/leopard.git",
             .upToNextMinor(from: "3.1.0")
         ),
