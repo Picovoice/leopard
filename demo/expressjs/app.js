@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const Parser = require('rss-parser');
 const axios = require('axios')
-const { Leopard, LeopardActivationLimitReached } = require('@picovoice/leopard-node')
+const { Leopard, LeopardActivationLimitReachedError } = require('@picovoice/leopard-node')
 
 const app = express();
 
@@ -60,7 +60,8 @@ app.post('/rss-transcribe', async (req, res) => {
     leo.release()
     res.send(transcript)
   } catch (err) {
-    if (err instanceof LeopardActivationLimitReached) {
+    console.log(err)
+    if (err instanceof LeopardActivationLimitReachedError) {
       console.error(`AccessKey has reached it's processing limit.`);
     } else {
       console.error(err);
