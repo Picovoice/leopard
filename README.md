@@ -637,6 +637,10 @@ function App(props) {
 
 ## Releases
 
+### v4.0.0 - December 31st, 2026
+
+- Bugfixes
+
 ### v3.1.0 - December 22nd, 2026
 
 - Bugfixes

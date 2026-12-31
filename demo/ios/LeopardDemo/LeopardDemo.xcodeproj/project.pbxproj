@@ -16,6 +16,7 @@
 		327698EADFD16D8F70823520 /* LeopardDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 327697358B823E5B2EF0FA8C /* LeopardDemoApp.swift */; };
 		32769B2E1B2C5A2A897FFB10 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32769F3923C69C8C0C435CCF /* ContentView.swift */; };
 		3463F6B430DB2DA4002494DC /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 3463F6B330DB2DA4002494DC /* Leopard */; };
+		5AAD704130E6C98500DD2E3E /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 5AAD704030E6C98500DD2E3E /* Leopard */; };
 		E19A09432D1A24BA0088A996 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = E19A09422D1A24BA0088A996 /* Leopard */; };
 /* End PBXBuildFile section */
 
@@ -36,6 +37,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1E9C522D2EEA3C0200860AA4 /* Leopard in Frameworks */,
+				5AAD704130E6C98500DD2E3E /* Leopard in Frameworks */,
 				1E9C52292EEA344B00860AA4 /* Leopard in Frameworks */,
 				3463F6B430DB2DA4002494DC /* Leopard in Frameworks */,
 				E19A09432D1A24BA0088A996 /* Leopard in Frameworks */,
@@ -119,7 +121,7 @@
 			);
 			mainGroup = 327692BCE8C735F3534C318E;
 			packageReferences = (
-				3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */,
+				5AAD703F30E6C98400DD2E3E /* XCRemoteSwiftPackageReference "leopard" */,
 			);
 			productRefGroup = 32769B87809678D96B1C6C55 /* Products */;
 			projectDirPath = "";
@@ -368,7 +370,15 @@
 			repositoryURL = "https://github.com/Picovoice/leopard";
 			requirement = {
 				kind = exactVersion;
-				version = 3.1.0;
+				version = 4.0.0;
+			};
+		};
+		5AAD703F30E6C98400DD2E3E /* XCRemoteSwiftPackageReference "leopard" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/picovoice/leopard";
+			requirement = {
+				kind = exactVersion;
+				version = 4.0.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -385,6 +395,11 @@
 		3463F6B330DB2DA4002494DC /* Leopard */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 3463F6B230DB2DA4002494DC /* XCRemoteSwiftPackageReference "leopard" */;
+			productName = Leopard;
+		};
+		5AAD704030E6C98500DD2E3E /* Leopard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5AAD703F30E6C98400DD2E3E /* XCRemoteSwiftPackageReference "leopard" */;
 			productName = Leopard;
 		};
 		E19A09422D1A24BA0088A996 /* Leopard */ = {

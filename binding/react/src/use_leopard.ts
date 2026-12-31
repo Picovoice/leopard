@@ -90,7 +90,7 @@ export const useLeopard = (): {
         return;
       }
 
-      if (pcm.length == 0) {
+      if (pcm.length === 0) {
         setResult({
           transcript: "",
           words: []
