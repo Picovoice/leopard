@@ -75,7 +75,10 @@ jobs:
       working-directory: binding/react-native/
 
     - name: Install dependencies
-      run: yarn ios-install
+      run: |
+        yarn ios-install
+        yarn patch-package
+        yarn react-native spm update
 
     - name: Build bundle
       run: yarn ios-bundle es
