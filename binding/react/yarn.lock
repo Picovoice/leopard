@@ -1265,10 +1265,10 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@picovoice/leopard-web@3.1.0":
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/@picovoice/leopard-web/-/leopard-web-3.1.0.tgz#86a8bd1dc8113363e1a66ebb92b030b82863ce70"
-  integrity sha512-qlxzvP16XfNwU/TcMmrJROIPQv7eXhhDXKqpZ1GxKAI7fo715OaFNzt8Tt60MoHtpao60ovfiaVMwRoe3LAZ8Q==
+"@picovoice/leopard-web@=4.0.1":
+  version "4.0.1"
+  resolved "https://registry.yarnpkg.com/@picovoice/leopard-web/-/leopard-web-4.0.1.tgz#50418e42c434b5535e6abcf11a153e81895f9c2b"
+  integrity sha512-C7nyFTfZROUrVFycs+eXwJhcJCF1BZV1X0YKH7jQokDncJZl+/TZkK5m+KrSnVzSNC4m+9jXoc+AaBnxTYE7/g==
   dependencies:
     "@picovoice/web-utils" "=1.4.3"
 
