@@ -32,5 +32,7 @@ yarn android-run ${LANGUAGE}  # builds and deploys to Android
 
 ```console
 yarn ios-install              # sets up environment
+yarn patch-package
+yarn react-native spm update
 yarn ios-run ${LANGUAGE}      # builds and deploys to iOS
 ```
