@@ -55,6 +55,7 @@ filedemo
 finalizer
 flac
 floatfmt
+foojay
 forêts
 fprintf
 général

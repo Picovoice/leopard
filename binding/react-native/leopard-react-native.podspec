@@ -16,5 +16,9 @@ Pod::Spec.new do |s|
   s.source_files = "ios/*.{h,m,mm,swift}"
 
   s.dependency "React"
-  s.dependency "Leopard-iOS", '~> 3.0.0'
+  spm_dependency(s,
+    url: "https://github.com/Picovoice/leopard.git",
+    requirement: { kind: "upToNextMajorVersion", minimumVersion: "3.1.0"}
+    products: ['Leopard']
+  )
 end

@@ -3,10 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0770A32430E574DB00D00D82 /* Leopard in Frameworks */ = {isa = PBXBuildFile; productRef = 0770A32330E574DB00D00D82 /* Leopard */; };
 		F4FF95D7245B92E800C19C63 /* Leopard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FF95D6245B92E800C19C63 /* Leopard.swift */; };
 /* End PBXBuildFile section */
 
@@ -23,10 +24,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		02112C5A25CCC1C800003A93 /* PvLeopard.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = PvLeopard.xcframework; sourceTree = "<group>"; };
+		0718EA5030E5689D00DB3DA5 /* Leopard-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Leopard-Bridging-Header.h"; sourceTree = "<group>"; };
+		0718EA5230E5689D00DB3DA5 /* Leopard.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Leopard.m; sourceTree = "<group>"; };
 		134814201AA4EA6300B7C361 /* libLeopard.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libLeopard.a; sourceTree = BUILT_PRODUCTS_DIR; };
-		B3E7B5891CC2AC0600A0062D /* Leopard.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Leopard.m; sourceTree = "<group>"; };
-		F4FF95D5245B92E700C19C63 /* Leopard-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Leopard-Bridging-Header.h"; sourceTree = "<group>"; };
 		F4FF95D6245B92E800C19C63 /* Leopard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Leopard.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -35,6 +35,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0770A32430E574DB00D00D82 /* Leopard in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -44,7 +45,6 @@
 		0212DAF9254CCFE1001A11F3 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				02112C5A25CCC1C800003A93 /* PvLeopard.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -54,6 +54,14 @@
 			children = (
 			);
 			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		0718EA5130E5689D00DB3DA5 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				0718EA5030E5689D00DB3DA5 /* Leopard-Bridging-Header.h */,
+			);
+			path = include;
 			sourceTree = "<group>";
 		};
 		134814211AA4EA7D00B7C361 /* Products */ = {
@@ -67,9 +75,9 @@
 		58B511D21A9E6C8500147676 = {
 			isa = PBXGroup;
 			children = (
+				0718EA5130E5689D00DB3DA5 /* include */,
+				0718EA5230E5689D00DB3DA5 /* Leopard.m */,
 				F4FF95D6245B92E800C19C63 /* Leopard.swift */,
-				B3E7B5891CC2AC0600A0062D /* Leopard.m */,
-				F4FF95D5245B92E700C19C63 /* Leopard-Bridging-Header.h */,
 				134814211AA4EA7D00B7C361 /* Products */,
 				0212DAF9254CCFE1001A11F3 /* Frameworks */,
 				C0A73A08B764400F863BFF62 /* Libraries */,
@@ -100,6 +108,9 @@
 			dependencies = (
 			);
 			name = Leopard;
+			packageProductDependencies = (
+				0770A32330E574DB00D00D82 /* Leopard */,
+			);
 			productName = RCTDataManager;
 			productReference = 134814201AA4EA6300B7C361 /* libLeopard.a */;
 			productType = "com.apple.product-type.library.static";
@@ -127,6 +138,9 @@
 				en,
 			);
 			mainGroup = 58B511D21A9E6C8500147676;
+			packageReferences = (
+				0770A32230E574DB00D00D82 /* XCRemoteSwiftPackageReference "leopard" */,
+			);
 			productRefGroup = 58B511D21A9E6C8500147676;
 			projectDirPath = "";
 			projectRoot = "";
@@ -314,6 +328,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0770A32230E574DB00D00D82 /* XCRemoteSwiftPackageReference "leopard" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Picovoice/leopard";
+			requirement = {
+				kind = exactVersion;
+				version = 3.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0770A32330E574DB00D00D82 /* Leopard */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0770A32230E574DB00D00D82 /* XCRemoteSwiftPackageReference "leopard" */;
+			productName = Leopard;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 58B511D31A9E6C8500147676 /* Project object */;
 }
