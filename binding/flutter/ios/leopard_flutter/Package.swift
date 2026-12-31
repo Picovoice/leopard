@@ -12,7 +12,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(path: "../../../../../../../../")
+        .package(url: "https://github.com/Picovoice/leopard.git", exact: "4.0.0")
     ],
     targets: [
         .target(
